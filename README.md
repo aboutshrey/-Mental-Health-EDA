@@ -38,3 +38,12 @@ The project incorporates the following visual analyses:
 Project Objective
 
 The broader objective is to demonstrate the application of statistical exploration and data visualization in understanding mental health-related data. Through systematic examination of the dataset, the project seeks to present meaningful descriptive insights while recognising that exploratory findings alone do not establish causation or clinical conclusions.
+
+Visualizations
+
+Age Distribution
+
+Stress Level Distribution
+
+Sleep Hours Distribution
+
