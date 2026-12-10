@@ -32,18 +32,12 @@ Visualizations
 The project incorporates the following visual analyses:
 
 1. Age Distribution — Examining the demographic composition of the dataset.
-2. Stress Level Distribution — Assessing the prevalence and variation of reported stress levels.
-3. Sleep Hours Distribution — Exploring sleep-duration patterns across observations.
+2. ![Age Distribution](plots/Age_distribution.png)
+3. Stress Level Distribution — Assessing the prevalence and variation of reported stress levels.
+4. ![Stress Level Distribution](plots/stress_distribution.png)
+5. Sleep Hours Distribution — Exploring sleep-duration patterns across observations.
+6. ![Sleep Hours Distribution](plots/sleep_distribution.png)
 
 Project Objective
 
 The broader objective is to demonstrate the application of statistical exploration and data visualization in understanding mental health-related data. Through systematic examination of the dataset, the project seeks to present meaningful descriptive insights while recognising that exploratory findings alone do not establish causation or clinical conclusions.
-
-Visualizations
-
-Age Distribution
-
-Stress Level Distribution
-
-Sleep Hours Distribution
-
