@@ -72,7 +72,7 @@ p1 <- ggplot(data, aes(x = .data[[age_col]])) +
   ) +
   theme_minimal()
 
-ggsave("plots/age_distribution.png", p1,
+ggsave("plots/Age_distribution.png", p1,
        width = 8, height = 5)
 
 # 6. Stress Level Distribution
